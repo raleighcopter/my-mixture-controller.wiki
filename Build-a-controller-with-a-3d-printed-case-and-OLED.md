@@ -5,7 +5,7 @@ he was kind enough to send me a box of cases to test.
 here's the wiring diagram. it's pretty simple.
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/1.jpg)
 and the schematic
-![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/xiao schematic.jpg)
+![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/xiao%20schematic.jpg)
 i start by tinning just the gate pin of the IRLD110PBF mosfet. do not tin th esource pin yet.
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/c3.jpg)
 then lay the 2k 0804 SMD resistor across the gate and source pins and solder the resistor to the gate pin. 
