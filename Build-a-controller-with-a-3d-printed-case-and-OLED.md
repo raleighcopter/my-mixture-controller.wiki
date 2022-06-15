@@ -8,7 +8,7 @@ and the schematic
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/xiao%20schematic.jpg)
 i start by tinning just the gate pin of the IRLD110PBF mosfet. do not tin th esource pin yet.
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/c3.jpg)
-then lay the 2k 0804 SMD resistor across the gate and source pins and solder the resistor to the gate pin. 
+then lay the 2.2k 0804 SMD resistor across the gate and source pins and solder the resistor to the gate pin. 
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/c4.jpg)
 now solder the other side of resistor to the source pin and then go back and reflow the solder on the gate pin.
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/c5.jpg)
