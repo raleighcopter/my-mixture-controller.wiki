@@ -2,6 +2,8 @@ The completed controller fits inside a custom 3d printed case by chris samoila (
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/controller.jpg)
 he was kind enough to send me a box of cases to test.
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/c2.jpg)
+here's the wiring diagram. it's pretty simple.
+![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/1.jpg)
 i start by tinning just the gate pin of the IRLD110PBF mosfet. do not tin th esource pin yet.
 ![](https://github.com/raleighcopter/my-mixture-controller/blob/main/photos/c3.jpg)
 then lay the 2k 0804 SMD resistor across the gate and source pins and solder the resistor to the gate pin. 
